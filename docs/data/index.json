@@ -1,6 +1,12 @@
 {
   "products": [
     {
+      "productId": "B0B8T1XTB4",
+      "title": "Black Level Overall Schwarz M",
+      "url": "https://www.amazon.de/dp/B0B8T1XTB4",
+      "currency": "EUR"
+    },
+    {
       "productId": "B00B4142MQ",
       "title": "Microsoft 365 Family | 1 Jahr | bis zu 6 Personen | Office Apps mit KI | bis zu 2 TB Cloudspeicher | Aktivierungscode per E-Mail",
       "url": "https://www.amazon.de/dp/B00B4142MQ",
